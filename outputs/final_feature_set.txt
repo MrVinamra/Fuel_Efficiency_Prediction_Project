@@ -1,0 +1,6 @@
+weight
+power_to_weight
+acceleration
+model_year
+origin_Japan
+origin_USA
